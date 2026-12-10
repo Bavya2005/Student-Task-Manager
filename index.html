@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <p class="eyebrow">STUDENT PRODUCTIVITY</p>
+      <h1>My Task Manager</h1>
+      <p class="subtitle">Plan your day. Finish one task at a time.</p>
+    </header>
+
+    <section class="summary" aria-label="Task summary">
+      <div class="summary-card">
+        <span id="totalCount">0</span>
+        <p>Total tasks</p>
+      </div>
+      <div class="summary-card">
+        <span id="pendingCount">0</span>
+        <p>Pending</p>
+      </div>
+      <div class="summary-card">
+        <span id="completedCount">0</span>
+        <p>Completed</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Add a task</h2>
+      <form id="taskForm">
+        <label for="taskInput">Task name</label>
+        <div class="form-row">
+          <input id="taskInput" type="text" placeholder="e.g. Practice Python arrays" maxlength="80" required>
+          <select id="priorityInput" aria-label="Task priority">
+            <option value="Low">Low</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="High">High</option>
+          </select>
+          <button type="submit">Add task</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="list-heading">
+        <h2>My tasks</h2>
+        <select id="filterSelect" aria-label="Filter tasks">
+          <option value="All">All tasks</option>
+          <option value="Pending">Pending</option>
+          <option value="Completed">Completed</option>
+        </select>
+      </div>
+      <ul id="taskList" class="task-list"></ul>
+      <p id="emptyMessage" class="empty-message">No tasks yet. Add your first task above!</p>
+    </section>
+
+    <footer>Made with HTML5, CSS3 and JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
